@@ -4,7 +4,6 @@
 ## Get latest from https://github.com/github/gitignore/blob/main/VisualStudio.gitignore
 
 # Images
-.png
 
 #Ignore environments
 .venv
@@ -436,3 +435,23 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# Python environments
+.venv/
+venv/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Downloaded raw data; keep the cleaned Day 1 artifact
+/data/*
+!/data/.gitkeep
+!/data/melbourne_house_prices_clean.csv
+
+# Credentials and local configuration
+.env
+kaggle.json
+
+# OS files
+.DS_Store
+Thumbs.db
